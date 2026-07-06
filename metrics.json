@@ -1,0 +1,68 @@
+{
+  "timestamp": "2026-06-22T01:35:41.143084",
+  "dataset": "GTSRB (German Traffic Sign Recognition Benchmark)",
+  "num_classes": 43,
+  "total_images": 18,
+  "models": [
+    {
+      "name": "ResNet18",
+      "parameters": 11198571,
+      "test_accuracy": 0.9964964964964965,
+      "test_precision": 0.9965730572163088,
+      "test_recall": 0.9964964964964965,
+      "test_f1": 0.9964926682586719,
+      "inference_time_ms": 13.311559955279032,
+      "train_time_sec": 2350.2698225975037
+    },
+    {
+      "name": "EfficientNet-B0",
+      "parameters": 4062631,
+      "test_accuracy": 0.9962462462462462,
+      "test_precision": 0.996304084365891,
+      "test_recall": 0.9962462462462462,
+      "test_f1": 0.9962397788086732,
+      "inference_time_ms": 14.492268115282059,
+      "train_time_sec": 3441.1644203662872
+    },
+    {
+      "name": "MobileNetV2",
+      "parameters": 2278955,
+      "test_accuracy": 0.9937437437437437,
+      "test_precision": 0.993881599526418,
+      "test_recall": 0.9937437437437437,
+      "test_f1": 0.9937544586286022,
+      "inference_time_ms": 11.4944688975811,
+      "train_time_sec": 2680.434000968933
+    },
+    {
+      "name": "DenseNet-121",
+      "parameters": 6997931,
+      "test_accuracy": 0.9962462462462462,
+      "test_precision": 0.9963105025837496,
+      "test_recall": 0.9962462462462462,
+      "test_f1": 0.9962331562603669,
+      "inference_time_ms": 39.55203468600909,
+      "train_time_sec": 7481.522752046585
+    },
+    {
+      "name": "CNN-STN",
+      "parameters": 967947,
+      "test_accuracy": 0.3866366366366366,
+      "test_precision": 0.363641821501845,
+      "test_recall": 0.3866366366366366,
+      "test_f1": 0.34586192020379447,
+      "inference_time_ms": 10.033164421717327,
+      "train_time_sec": 1678.483253955841
+    },
+    {
+      "name": "VGG-16",
+      "parameters": 134436715,
+      "test_accuracy": 0.052552552552552555,
+      "test_precision": 0.0027617707797887975,
+      "test_recall": 0.052552552552552555,
+      "test_f1": 0.005247758457458885,
+      "inference_time_ms": 75.2652923266093,
+      "train_time_sec": 14314.184578418732
+    }
+  ]
+}
